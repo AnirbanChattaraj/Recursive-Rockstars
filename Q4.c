@@ -1,4 +1,4 @@
-//Factorial of a number (N!)
+//Factorial of a number (N!) using recursion
 #include<stdio.h>
 int factorial(int x){
     if (x==1)
